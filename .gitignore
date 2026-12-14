@@ -1,0 +1,21 @@
+# --- raw neuroimaging data (download from OpenNeuro, see README) ---
+data/raw/
+data/ids.txt
+data/download.log
+data/download_errors.log
+
+# --- generated split tables (reproducible; they store absolute local paths) ---
+data/splits.csv
+data/matched_cohort.csv
+
+# --- trained model weights (reproducible by running the pipeline) ---
+*.pth
+
+# --- python ---
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# --- os ---
+.DS_Store
